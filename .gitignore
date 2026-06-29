@@ -1,0 +1,10 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+secrets.json
+
+# Frontend
+resume-analyzer-client/node_modules/
+resume-analyzer-client/dist/
